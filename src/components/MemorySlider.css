@@ -1,0 +1,207 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+.memory-section{
+min-height:100vh;
+padding:80px 0;
+background:linear-gradient(135deg,#ffe8ef,#ffd8f2,#f4deff);
+overflow:hidden;
+position:relative;
+}
+
+.memory-section h1{
+text-align:center;
+font-size:48px;
+margin-bottom:60px;
+color:#d81b60;
+}
+
+.slider{
+overflow:hidden;
+width:100%;
+}
+
+.slide-track{
+display:flex;
+width:calc(420px * 12);
+animation:scroll 35s linear infinite;
+}
+
+.slider:hover .slide-track{
+animation-play-state:paused;
+}
+
+.memory-card{
+width:380px;
+margin:20px;
+border-radius:25px;
+overflow:hidden;
+background:rgba(255,255,255,.25);
+backdrop-filter:blur(18px);
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+flex-shrink:0;
+transition:.4s;
+}
+
+.memory-card:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.memory-card img{
+width:100%;
+height:280px;
+object-fit:cover;
+}
+
+.memory-content{
+padding:22px;
+}
+
+.memory-content h2{
+color:#d81b60;
+margin-bottom:12px;
+}
+
+.memory-content p{
+line-height:1.8;
+color:#555;
+}
+
+.continue-btn{
+display:block;
+margin:70px auto;
+padding:16px 45px;
+border:none;
+border-radius:40px;
+font-size:18px;
+cursor:pointer;
+color:white;
+background:linear-gradient(to right,#ff4d88,#ff78a7);
+transition:.4s;
+}
+
+.continue-btn:hover{
+transform:scale(1.06);
+box-shadow:0 12px 30px rgba(255,77,136,.4);
+}
+
+.memory-bg{
+position:absolute;
+width:350px;
+height:350px;
+border-radius:50%;
+filter:blur(110px);
+animation:float 10s infinite alternate;
+}
+
+.one{
+background:#ff5c9f66;
+left:-120px;
+top:-120px;
+}
+
+.two{
+background:#b84dff66;
+right:-120px;
+bottom:-120px;
+}
+
+@keyframes float{
+
+100%{
+transform:translate(80px,60px);
+}
+
+}
+
+@keyframes scroll{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(calc(-420px * 6));
+}
+
+}
+
+@media(max-width:768px){
+
+.memory-section h1{
+font-size:34px;
+}
+
+.memory-card{
+width:300px;
+}
+
+.memory-card img{
+height:220px;
+}
+
+.slide-track{
+width:calc(340px * 12);
+}
+
+@keyframes scroll{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(calc(-340px * 6));
+}
+
+}
+
+}
+.image-box{
+    position:relative;
+    width:100%;
+    height:320px;
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.blur-bg{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:blur(20px);
+    transform:scale(1.2);
+    opacity:.45;
+}
+
+.main-img{
+    position:relative;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    z-index:2;
+}
+
+
+.memory-card img{
+
+    width:100%;
+
+    max-height:320px;
+
+    object-fit:contain;
+
+    display:block;
+
+    margin:auto;
+
+    border-radius:18px;
+
+    /* background:white; */
+
+}
